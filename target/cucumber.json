@@ -1,0 +1,113 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2025-08-26T04:26:36.230Z",
+        "before": [
+          {
+            "result": {
+              "duration": 7266893300,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Hooks.setUp()"
+            }
+          }
+        ],
+        "line": 27,
+        "name": "Login with multiple users",
+        "description": "",
+        "id": "login-functionality;login-with-multiple-users",
+        "after": [
+          {
+            "result": {
+              "duration": 949604400,
+              "status": "passed"
+            },
+            "match": {
+              "location": "Hooks.Hooks.tearDown(io.cucumber.java.Scenario)"
+            }
+          }
+        ],
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 6027532500,
+              "status": "passed"
+            },
+            "line": 28,
+            "name": "User is on the login page",
+            "match": {
+              "location": "StepDefinitions.StepDefinitions.user_is_on_the_login_page()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "duration": 20096019600,
+              "status": "passed"
+            },
+            "line": 29,
+            "name": "user enters credentials",
+            "match": {
+              "location": "StepDefinitions.StepDefinitions.user_enters_credentials(io.cucumber.datatable.DataTable)"
+            },
+            "rows": [
+              {
+                "cells": [
+                  "username",
+                  "password"
+                ]
+              },
+              {
+                "cells": [
+                  "Admin",
+                  "admin123"
+                ]
+              }
+            ],
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 9039954000,
+              "status": "passed"
+            },
+            "line": 32,
+            "name": "user clicks on the login button",
+            "match": {
+              "location": "StepDefinitions.StepDefinitions.user_clicks_on_the_login_button()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 8144231200,
+              "status": "passed"
+            },
+            "line": 33,
+            "name": "user is naqvigated to home page",
+            "match": {
+              "location": "StepDefinitions.StepDefinitions.user_is_naqvigated_to_home_page()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@sanity"
+          }
+        ]
+      }
+    ],
+    "name": "Login Functionality",
+    "description": "",
+    "id": "login-functionality",
+    "keyword": "Feature",
+    "uri": "file:src/test/resources/Features/login.feature",
+    "tags": []
+  }
+]
